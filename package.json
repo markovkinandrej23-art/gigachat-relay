@@ -1,0 +1,17 @@
+{
+  "name": "gigachat-relay",
+  "version": "1.0.0",
+  "description": "Мини-релей, доверяющий сертификату НУЦ Минцифры, для доступа к GigaChat из Cloudflare Worker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.7",
+    "form-data": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
